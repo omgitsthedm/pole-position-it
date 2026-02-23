@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+  <title id="t">Hybrid Illustration</title>
+  <desc id="d">Two connected operating models merged by central orchestration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fff6f3"/><stop offset="1" stop-color="#ffe4de"/></linearGradient>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#c43428"/><stop offset="1" stop-color="#ff7f5c"/></linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="34" fill="url(#bg)"/>
+  <g stroke="#efbbb1" stroke-width="2" fill="none" opacity="0.66"><path d="M70 110h180l30 30h210"/><path d="M96 286h180l30-26h192"/></g>
+  <g stroke="url(#line)" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="170" y="118" width="180" height="190" rx="20"/>
+    <rect x="370" y="118" width="180" height="190" rx="20"/>
+    <path d="M350 212h20"/>
+  </g>
+</svg>

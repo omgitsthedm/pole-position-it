@@ -1,0 +1,36 @@
+# Pole Position IT (AI/LLM summary)
+Website: https://polepositionit.net
+Service area: Tampa Bay & Florida
+Contact: info@polepositionit.net | +1-813-592-3090
+
+## What we do
+We provide managed IT support for small and mid-sized businesses: help desk, cybersecurity, Microsoft 365 administration, backup & disaster recovery, networking/Wi‑Fi, cloud hosted VoIP, cloud computing and migrations, compliance‑ready IT controls, and IT projects.
+
+## Primary pages
+- Home: https://polepositionit.net/
+- Solutions: https://polepositionit.net/solutions.html
+- About: https://polepositionit.net/about.html
+- Learn: https://polepositionit.net/learn.html
+- Contact: https://polepositionit.net/contact.html
+
+## Fast answers
+- Free consult: available via https://polepositionit.net/contact.html#consult
+- Support: https://polepositionit.net/contact.html#support
+
+## Guides
+- https://polepositionit.net/learn/managed-it-tampa-bay.html
+- https://polepositionit.net/learn/cybersecurity-baseline-small-business.html
+- https://polepositionit.net/learn/microsoft-365-security-checklist.html
+- https://polepositionit.net/learn/backup-and-disaster-recovery-rpo-rto.html
+- https://polepositionit.net/learn/business-wifi-and-network-reliability.html
+- https://polepositionit.net/learn/hosted-voip-business-phone-systems.html
+- https://polepositionit.net/learn/compliance-ready-it-small-clinics.html
+- https://polepositionit.net/learn/onboarding-offboarding-it-checklist.html
+- Managed IT Services in Tampa Bay: What You’re Actually Paying For: https://polepositionit.net/learn/managed-it-tampa-bay.html
+- Small Business Cybersecurity in Tampa: The 10 Controls That Reduce Risk Fast: https://polepositionit.net/learn/cybersecurity-basics-small-business-tampa.html
+- Microsoft 365 Security Checklist: The 12 Settings Most Teams Miss: https://polepositionit.net/learn/microsoft-365-security-checklist.html
+- Backup & Disaster Recovery for Tampa Businesses: Backups Only Count If They Restore: https://polepositionit.net/learn/backup-and-disaster-recovery-tampa.html
+- Office Wi‑Fi Keeps Dropping? The 9 Causes We See Most (and How to Fix Them): https://polepositionit.net/learn/office-wifi-keeps-dropping.html
+- How to Spot a Phishing Email in 30 Seconds (and What to Do Next): https://polepositionit.net/learn/spot-phishing-fast.html
+- Cloud Hosted VoIP in Tampa: What to Expect (Quality, Routing, and Admin Control): https://polepositionit.net/learn/cloud-hosted-voip-tampa.html
+- Compliance-Ready IT (HIPAA/PCI): Practical Controls That Don’t Slow Your Team: https://polepositionit.net/learn/compliance-ready-it-hipaa-pci.html

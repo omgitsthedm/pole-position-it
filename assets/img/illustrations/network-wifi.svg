@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+  <title id="t">Network and Wi-Fi Illustration</title>
+  <desc id="d">Network nodes and Wi-Fi arcs over soft circuit geometry.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff7f5"/>
+      <stop offset="1" stop-color="#ffe8e2"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#cc3229"/>
+      <stop offset="1" stop-color="#ff795c"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="34" fill="url(#bg)"/>
+  <g stroke="#eebcb2" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M82 110h170l30 30h208"/><path d="M108 262h180l30-26h194"/>
+    <path d="M76 322h154l34-30h206"/><path d="M522 90h146"/>
+    <circle cx="282" cy="140" r="5"/><circle cx="492" cy="140" r="5"/><circle cx="320" cy="236" r="5"/>
+  </g>
+  <g stroke="url(#line)" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="220" cy="220" r="26"/>
+    <circle cx="500" cy="130" r="26"/>
+    <circle cx="500" cy="306" r="26"/>
+    <path d="M246 220h228"/>
+    <path d="M478 154l-82 52"/>
+    <path d="M478 282l-82-50"/>
+    <path d="M304 312c36-36 94-36 130 0"/>
+    <path d="M330 338c22-22 56-22 78 0"/>
+  </g>
+</svg>
