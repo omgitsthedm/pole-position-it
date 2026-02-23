@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+  <title id="t">Retainer Illustration</title>
+  <desc id="d">Structured agreement document and ongoing checkpoints.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fff7f6"/><stop offset="1" stop-color="#ffe7e6"/></linearGradient>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#bf2e35"/><stop offset="1" stop-color="#ff7259"/></linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="34" fill="url(#bg)"/>
+  <g stroke="#edbcc0" stroke-width="2" fill="none" opacity="0.66">
+    <path d="M76 112h176l34 28h190"/><path d="M100 268h170l30-28h206"/>
+  </g>
+  <g stroke="url(#line)" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="242" y="94" width="236" height="250" rx="28"/>
+    <path d="M286 164h148"/><path d="M286 216h148"/><path d="M286 268h104"/>
+  </g>
+</svg>

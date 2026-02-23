@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+  <title id="t">Knowledge Base Illustration</title>
+  <desc id="d">Open guidebook over digital circuit traces.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fff8f7"/><stop offset="1" stop-color="#ffe9e7"/></linearGradient>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#cb2f2f"/><stop offset="1" stop-color="#ff7d5b"/></linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="34" fill="url(#bg)"/>
+  <g stroke="#eebac0" stroke-width="2" fill="none" opacity="0.68"><path d="M66 112h178l34 30h204"/><path d="M92 286h182l30-28h194"/></g>
+  <g stroke="url(#line)" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M162 110h174c36 0 64 28 64 64v152H226c-36 0-64-28-64-64z"/>
+    <path d="M558 110H384v216h174c36 0 64-28 64-64V174c0-36-28-64-64-64z"/>
+    <path d="M260 188h88"/><path d="M442 188h88"/>
+  </g>
+</svg>

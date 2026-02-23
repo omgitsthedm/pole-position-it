@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+  <title id="t">Cloud and Microsoft 365 Illustration</title>
+  <desc id="d">Cloud icon connected to a secure collaboration grid.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff8f3"/>
+      <stop offset="1" stop-color="#ffebe3"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#d63b2f"/>
+      <stop offset="1" stop-color="#ff8860"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="34" fill="url(#bg)"/>
+  <g stroke="#efc2b8" stroke-width="2" fill="none" opacity="0.66">
+    <path d="M80 110h130l36 34h164"/><path d="M112 260h170l24-24h208"/>
+    <path d="M70 322h156l30-30h194"/><path d="M520 90h150"/>
+    <circle cx="246" cy="144" r="5"/><circle cx="410" cy="144" r="5"/><circle cx="306" cy="236" r="5"/>
+  </g>
+  <g stroke="url(#line)" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M250 250h228c44 0 80-34 80-76s-34-74-78-76c-16-48-60-82-112-82-62 0-114 50-118 112-52 2-92 42-92 92s42 90 92 90z"/>
+    <path d="M258 316h208"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+  <title id="t">Backup and Recovery Illustration</title>
+  <desc id="d">Layered backup disks and restore arrow on circuit paths.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff8f6"/>
+      <stop offset="1" stop-color="#ffe9e5"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#c53530"/>
+      <stop offset="1" stop-color="#ff6d58"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="34" fill="url(#bg)"/>
+  <g stroke="#ecb8b1" stroke-width="2" fill="none" opacity="0.68">
+    <path d="M70 116h188l36 32h190"/><path d="M92 268h196l26-22h190"/>
+    <path d="M82 326h144l34-30h190"/><path d="M520 88h146"/>
+    <circle cx="294" cy="148" r="5"/><circle cx="486" cy="148" r="5"/><circle cx="316" cy="246" r="5"/>
+  </g>
+  <g stroke="url(#line)" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="360" cy="138" rx="138" ry="46"/>
+    <path d="M222 138v110c0 26 62 46 138 46s138-20 138-46V138"/>
+    <path d="M302 320h116"/>
+    <path d="M500 220l48 48 70-70"/>
+  </g>
+</svg>

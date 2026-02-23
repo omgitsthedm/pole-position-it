@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+  <title id="t">Leadership Illustration</title>
+  <desc id="d">Leadership avatar in front of strategic signal geometry.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fff8f6"/><stop offset="1" stop-color="#ffeae6"/></linearGradient>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#bf2e2a"/><stop offset="1" stop-color="#ff7f5c"/></linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="34" fill="url(#bg)"/>
+  <g stroke="#efbdb4" stroke-width="2" fill="none" opacity="0.66"><path d="M78 108h170l34 30h206"/><path d="M90 290h190l28-26h196"/></g>
+  <g stroke="url(#line)" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="360" cy="170" r="76"/>
+    <path d="M228 332c30-64 82-98 132-98s102 34 132 98"/>
+  </g>
+</svg>
